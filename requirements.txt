@@ -1,0 +1,6 @@
+pandas==2.2.2
+numpy==1.26.4 # 2.1.1
+scikit-learn==1.5.2
+inquirer==3.4.0
+spacy==3.7.6
+python-Levenshtein==0.26.0

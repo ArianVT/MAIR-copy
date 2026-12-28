@@ -1,0 +1,86 @@
+[
+    {
+        "model_name": "Logistic Regression",
+        "model_specs": {
+            "clf__max_iter": 100,
+            "clf__penalty": "l2",
+            "clf__random_state": 42,
+            "clf__solver": "newton-cg"
+        },
+        "model_descr": "BOW (unigrams)",
+        "model_best_score": 0.8952819259371053,
+        "model_class_report": "              precision    recall  f1-score   support\n\n         ack       0.00      0.00      0.00         2\n      affirm       1.00      0.85      0.92        27\n         bye       1.00      0.38      0.55         8\n     confirm       0.89      0.81      0.85        21\n        deny       0.00      0.00      0.00         2\n       hello       0.86      1.00      0.92         6\n      inform       0.92      0.95      0.94       435\n      negate       1.00      1.00      1.00        32\n        null       0.62      0.30      0.41        43\n      repeat       0.00      0.00      0.00         2\n     reqalts       0.72      0.92      0.81        62\n     request       0.95      0.97      0.96       149\n    thankyou       0.71      0.80      0.75        15\n\n    accuracy                           0.90       804\n   macro avg       0.67      0.61      0.62       804\nweighted avg       0.89      0.90      0.89       804\n",
+        "model_confusion_matrix": "predicted    affirm   confirm     hello    inform    negate      null   reqalts   request  thankyou\nactual                                                                                             \naffirm     0.000000  0.000000  0.000000  0.500000  0.000000  0.000000  0.000000  0.500000  0.000000\nbye        0.000000  0.000000  0.000000  1.000000  0.000000  0.000000  0.000000  0.000000  0.000000\nconfirm    0.000000  0.000000  0.000000  1.000000  0.000000  0.000000  0.000000  0.000000  0.000000\ninform     0.031746  0.000000  0.000000  0.539683  0.015873  0.000000  0.142857  0.238095  0.031746\nnegate     0.000000  0.000000  0.500000  0.500000  0.000000  0.000000  0.000000  0.000000  0.000000\nnull       0.000000  0.000000  0.000000  0.333333  0.000000  0.222222  0.111111  0.333333  0.000000\nrepeat     0.000000  0.000000  0.000000  1.000000  0.000000  0.000000  0.000000  0.000000  0.000000\nreqalts    0.000000  0.000000  0.000000  1.000000  0.000000  0.000000  0.000000  0.000000  0.000000\nrequest    0.043478  0.021739  0.043478  0.565217  0.043478  0.000000  0.021739  0.239130  0.021739\nthankyou   0.000000  0.000000  0.000000  0.000000  0.500000  0.000000  0.000000  0.500000  0.000000"
+    },
+    {
+        "model_name": "Random Forest Classifier",
+        "model_specs": {
+            "clf__criterion": "entropy",
+            "clf__max_depth": 9,
+            "clf__max_features": "sqrt",
+            "clf__min_samples_leaf": 3,
+            "clf__n_estimators": 5,
+            "clf__random_state": 42
+        },
+        "model_descr": "BOW (unigrams)",
+        "model_best_score": 0.7637743609492759,
+        "model_class_report": "              precision    recall  f1-score   support\n\n         ack       0.00      0.00      0.00         2\n      affirm       1.00      0.63      0.77        27\n         bye       0.00      0.00      0.00         8\n     confirm       0.00      0.00      0.00        21\n        deny       0.00      0.00      0.00         2\n       hello       0.00      0.00      0.00         6\n      inform       0.66      0.98      0.79       435\n      negate       0.00      0.00      0.00        32\n        null       0.00      0.00      0.00        43\n      repeat       0.00      0.00      0.00         2\n     reqalts       0.73      0.39      0.51        62\n     request       0.95      0.67      0.79       149\n    thankyou       0.00      0.00      0.00        15\n\n    accuracy                           0.71       804\n   macro avg       0.26      0.21      0.22       804\nweighted avg       0.62      0.71      0.64       804\n",
+        "model_confusion_matrix": "predicted    affirm    inform   reqalts   request\nactual                                           \naffirm     0.000000  0.500000  0.000000  0.500000\nbye        0.000000  1.000000  0.000000  0.000000\nconfirm    0.000000  1.000000  0.000000  0.000000\ninform     0.015873  0.793651  0.015873  0.174603\nnegate     0.000000  1.000000  0.000000  0.000000\nnull       0.000000  0.888889  0.111111  0.000000\nrepeat     0.000000  1.000000  0.000000  0.000000\nreqalts    0.000000  1.000000  0.000000  0.000000\nrequest    0.043478  0.760870  0.021739  0.173913\nthankyou   0.000000  0.500000  0.000000  0.500000"
+    },
+    {
+        "model_name": "Logistic Regression",
+        "model_specs": {
+            "clf__max_iter": 100,
+            "clf__penalty": "l2",
+            "clf__random_state": 42,
+            "clf__solver": "newton-cg"
+        },
+        "model_descr": "BOW (unigrams or bigrams)",
+        "model_best_score": 0.9020879719136582,
+        "model_class_report": "              precision    recall  f1-score   support\n\n         ack       0.00      0.00      0.00         2\n      affirm       1.00      0.85      0.92        27\n         bye       1.00      0.38      0.55         8\n     confirm       0.90      0.90      0.90        21\n        deny       1.00      0.50      0.67         2\n       hello       0.86      1.00      0.92         6\n      inform       0.92      0.97      0.94       435\n      negate       1.00      0.97      0.98        32\n        null       0.74      0.33      0.45        43\n      repeat       0.00      0.00      0.00         2\n     reqalts       0.78      0.97      0.86        62\n     request       0.96      0.97      0.96       149\n    thankyou       0.71      0.80      0.75        15\n\n    accuracy                           0.91       804\n   macro avg       0.76      0.66      0.69       804\nweighted avg       0.91      0.91      0.90       804\n",
+        "model_confusion_matrix": "predicted    affirm   confirm     hello    inform    negate      null   reqalts   request  thankyou\nactual                                                                                             \naffirm     0.000000  0.000000  0.000000  0.500000  0.000000  0.000000  0.000000  0.500000  0.000000\nbye        0.000000  0.000000  0.000000  1.000000  0.000000  0.000000  0.000000  0.000000  0.000000\nconfirm    0.000000  0.000000  0.000000  1.000000  0.000000  0.000000  0.000000  0.000000  0.000000\ninform     0.031746  0.000000  0.000000  0.555556  0.015873  0.000000  0.126984  0.238095  0.031746\nnegate     0.000000  0.000000  0.500000  0.500000  0.000000  0.000000  0.000000  0.000000  0.000000\nnull       0.000000  0.000000  0.000000  0.333333  0.000000  0.222222  0.111111  0.333333  0.000000\nrepeat     0.000000  0.000000  0.000000  1.000000  0.000000  0.000000  0.000000  0.000000  0.000000\nreqalts    0.000000  0.000000  0.000000  1.000000  0.000000  0.000000  0.000000  0.000000  0.000000\nrequest    0.043478  0.021739  0.043478  0.565217  0.043478  0.000000  0.021739  0.239130  0.021739\nthankyou   0.000000  0.000000  0.000000  0.000000  0.500000  0.000000  0.000000  0.500000  0.000000"
+    },
+    {
+        "model_name": "Random Forest Classifier",
+        "model_specs": {
+            "clf__criterion": "gini",
+            "clf__max_depth": 9,
+            "clf__max_features": "sqrt",
+            "clf__min_samples_leaf": 3,
+            "clf__n_estimators": 25,
+            "clf__random_state": 42
+        },
+        "model_descr": "BOW (unigrams or bigrams)",
+        "model_best_score": 0.7198637200640806,
+        "model_class_report": "              precision    recall  f1-score   support\n\n         ack       0.00      0.00      0.00         2\n      affirm       0.00      0.00      0.00        27\n         bye       0.00      0.00      0.00         8\n     confirm       0.00      0.00      0.00        21\n        deny       0.00      0.00      0.00         2\n       hello       0.00      0.00      0.00         6\n      inform       0.62      1.00      0.77       435\n      negate       0.00      0.00      0.00        32\n        null       0.00      0.00      0.00        43\n      repeat       0.00      0.00      0.00         2\n     reqalts       0.67      0.03      0.06        62\n     request       0.98      0.68      0.81       149\n    thankyou       0.00      0.00      0.00        15\n\n    accuracy                           0.67       804\n   macro avg       0.17      0.13      0.13       804\nweighted avg       0.57      0.67      0.57       804\n",
+        "model_confusion_matrix": "predicted    inform   reqalts   request\nactual                                 \naffirm     0.500000  0.000000  0.500000\nbye        1.000000  0.000000  0.000000\nconfirm    1.000000  0.000000  0.000000\ninform     0.825397  0.015873  0.158730\nnegate     1.000000  0.000000  0.000000\nnull       0.888889  0.000000  0.111111\nrepeat     1.000000  0.000000  0.000000\nreqalts    1.000000  0.000000  0.000000\nrequest    0.847826  0.000000  0.152174\nthankyou   0.500000  0.000000  0.500000"
+    },
+    {
+        "model_name": "Logistic Regression",
+        "model_specs": {
+            "clf__max_iter": 100,
+            "clf__penalty": "l2",
+            "clf__random_state": 42,
+            "clf__solver": "newton-cg"
+        },
+        "model_descr": "BOW (bigrams)",
+        "model_best_score": 0.8379809486802073,
+        "model_class_report": "              precision    recall  f1-score   support\n\n         ack       0.00      0.00      0.00         2\n      affirm       1.00      0.26      0.41        27\n         bye       1.00      0.12      0.22         8\n     confirm       0.94      0.76      0.84        21\n        deny       1.00      0.50      0.67         2\n       hello       1.00      1.00      1.00         6\n      inform       0.80      0.97      0.87       435\n      negate       1.00      0.22      0.36        32\n        null       0.33      0.02      0.04        43\n      repeat       0.00      0.00      0.00         2\n     reqalts       0.74      0.87      0.80        62\n     request       0.97      0.91      0.94       149\n    thankyou       0.60      0.80      0.69        15\n\n    accuracy                           0.82       804\n   macro avg       0.72      0.50      0.53       804\nweighted avg       0.81      0.82      0.79       804\n",
+        "model_confusion_matrix": "predicted    affirm   confirm     hello    inform    negate   reqalts   request  thankyou\nactual                                                                                   \naffirm     0.000000  0.000000  0.000000  0.500000  0.000000  0.000000  0.500000  0.000000\nbye        0.000000  0.000000  0.000000  1.000000  0.000000  0.000000  0.000000  0.000000\nconfirm    0.000000  0.000000  0.000000  1.000000  0.000000  0.000000  0.000000  0.000000\ninform     0.000000  0.000000  0.000000  0.634921  0.000000  0.095238  0.238095  0.031746\nnegate     0.000000  0.000000  0.000000  1.000000  0.000000  0.000000  0.000000  0.000000\nnull       0.000000  0.111111  0.000000  0.444444  0.000000  0.111111  0.333333  0.000000\nrepeat     0.000000  0.000000  0.000000  1.000000  0.000000  0.000000  0.000000  0.000000\nreqalts    0.000000  0.000000  0.000000  1.000000  0.000000  0.000000  0.000000  0.000000\nrequest    0.021739  0.021739  0.043478  0.630435  0.021739  0.021739  0.217391  0.021739\nthankyou   0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.500000  0.500000"
+    },
+    {
+        "model_name": "Random Forest Classifier",
+        "model_specs": {
+            "clf__criterion": "gini",
+            "clf__max_depth": 9,
+            "clf__max_features": "sqrt",
+            "clf__min_samples_leaf": 3,
+            "clf__n_estimators": 5,
+            "clf__random_state": 42
+        },
+        "model_descr": "BOW (bigrams)",
+        "model_best_score": 0.6847367107835952,
+        "model_class_report": "              precision    recall  f1-score   support\n\n         ack       0.00      0.00      0.00         2\n      affirm       0.00      0.00      0.00        27\n         bye       0.00      0.00      0.00         8\n     confirm       1.00      0.24      0.38        21\n        deny       0.00      0.00      0.00         2\n       hello       0.00      0.00      0.00         6\n      inform       0.60      1.00      0.75       435\n      negate       0.00      0.00      0.00        32\n        null       0.00      0.00      0.00        43\n      repeat       0.00      0.00      0.00         2\n     reqalts       0.00      0.00      0.00        62\n     request       0.96      0.49      0.65       149\n    thankyou       0.00      0.00      0.00        15\n\n    accuracy                           0.64       804\n   macro avg       0.20      0.13      0.14       804\nweighted avg       0.53      0.64      0.54       804\n",
+        "model_confusion_matrix": "predicted   confirm    inform   request\nactual                                 \naffirm     0.000000  0.500000  0.500000\nbye        0.000000  1.000000  0.000000\nconfirm    0.000000  1.000000  0.000000\ninform     0.000000  0.888889  0.111111\nnegate     0.000000  1.000000  0.000000\nnull       0.000000  1.000000  0.000000\nrepeat     0.000000  1.000000  0.000000\nreqalts    0.000000  1.000000  0.000000\nrequest    0.021739  0.804348  0.173913\nthankyou   0.000000  1.000000  0.000000"
+    }
+]
